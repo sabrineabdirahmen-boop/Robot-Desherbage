@@ -1,0 +1,387 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- This URDF was automatically created by SolidWorks to URDF Exporter! Originally created by Stephen Brawner (brawner@gmail.com) 
+     Commit Version: 1.6.0-4-g7f85cfe  Build Version: 1.6.7995.38578
+     For more information, please see http://wiki.ros.org/sw_urdf_exporter -->
+<robot
+  name="v-">
+  <link
+    name="base_link">
+    <inertial>
+      <origin
+        xyz="-0.00150246491383593 5.81090336469747E-06 -0.209979076734502"
+        rpy="0 0 0" />
+      <mass
+        value="116.991710188751" />
+      <inertia
+        ixx="3.25008987669794"
+        ixy="-3.96273238092583E-05"
+        ixz="-0.0175275436624939"
+        iyy="6.46812295740941"
+        iyz="-3.97140233334571E-05"
+        izz="6.23473230307263" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/base_link.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.792156862745098 0.819607843137255 0.933333333333333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/base_link.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <link
+    name="link_BD">
+    <inertial>
+      <origin
+        xyz="8.0496E-06 0.075064 3.99E-06"
+        rpy="0 0 0" />
+      <mass
+        value="8.522" />
+      <inertia
+        ixx="0.065266"
+        ixy="3.7196E-06"
+        ixz="-4.0878E-06"
+        iyy="0.10622"
+        iyz="2.5644E-06"
+        izz="0.065266" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_BD.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_BD.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_BD"
+    type="continuous">
+    <origin
+      xyz="-0.275 -0.375 -0.4"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_BD" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="link_AD">
+    <inertial>
+      <origin
+        xyz="0.00030365 0.045064 0.00017294"
+        rpy="0 0 0" />
+      <mass
+        value="8.522" />
+      <inertia
+        ixx="0.065265"
+        ixy="3.9672E-06"
+        ixz="-3.9821E-06"
+        iyy="0.10622"
+        iyz="2.1617E-06"
+        izz="0.065267" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_AD.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_AD.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_AD"
+    type="continuous">
+    <origin
+      xyz="0.2747 -0.345 -0.40017"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_AD" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="link_BG">
+    <inertial>
+      <origin
+        xyz="0.00023394 -0.045064 0.00025958"
+        rpy="0 0 0" />
+      <mass
+        value="8.522" />
+      <inertia
+        ixx="0.065265"
+        ixy="-2.961E-06"
+        ixz="-4.0047E-06"
+        iyy="0.10622"
+        iyz="-3.4124E-06"
+        izz="0.065267" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_BG.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_BG.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_BG"
+    type="continuous">
+    <origin
+      xyz="-0.27523 0.345 -0.40025"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_BG" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+  <link
+    name="link_AG">
+    <inertial>
+      <origin
+        xyz="0.00028428 -0.045064 0.00020322"
+        rpy="0 0 0" />
+      <mass
+        value="8.522" />
+      <inertia
+        ixx="0.065264"
+        ixy="-3.6254E-06"
+        ixz="-3.2886E-06"
+        iyy="0.10622"
+        iyz="-2.696E-06"
+        izz="0.065269" />
+    </inertial>
+    <visual>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_AG.STL" />
+      </geometry>
+      <material
+        name="">
+        <color
+          rgba="0.79216 0.81961 0.93333 1" />
+      </material>
+    </visual>
+    <collision>
+      <origin
+        xyz="0 0 0"
+        rpy="0 0 0" />
+      <geometry>
+        <mesh
+          filename="package://v-/meshes/link_AG.STL" />
+      </geometry>
+    </collision>
+  </link>
+  <joint
+    name="joint_AG"
+    type="continuous">
+    <origin
+      xyz="0.27472 0.345 -0.4002"
+      rpy="0 0 0" />
+    <parent
+      link="base_link" />
+    <child
+      link="link_AG" />
+    <axis
+      xyz="0 1 0" />
+  </joint>
+<gazebo>
+  <plugin name="skid_steer_drive_controller" filename="libgazebo_ros_skid_steer_drive.so">
+    <updateRate>100.0</updateRate>
+    <robotNamespace>/</robotNamespace>
+    <leftFrontJoint>joint_AG</leftFrontJoint>
+    <rightFrontJoint>joint_AD</rightFrontJoint>
+    <leftRearJoint>joint_BG</leftRearJoint>
+    <rightRearJoint>joint_BD</rightRearJoint>
+    <wheelSeparation>0.4</wheelSeparation>
+    <wheelDiameter>0.215</wheelDiameter>
+    <robotBaseFrame>base_link</robotBaseFrame>
+    <torque>600</torque>
+    <topicName>cmd_vel</topicName>
+    <broadcastTF>false</broadcastTF>
+  </plugin>
+  </gazebo>
+
+<!-- Ajoute ce lien pour la caméra -->
+<link name="camera_link">
+  <visual>
+    <geometry>
+      <box size="0.05 0.05 0.05"/>
+    </geometry>
+    <material name="blue"/>
+  </visual>
+</link>
+
+<!-- Fixe la caméra à la base du robot -->
+<joint name="camera_joint" type="fixed">
+  <parent link="base_link"/>
+  <child link="camera_link"/>
+  <origin xyz="0 0 0.3" rpy="0 0 0"/>
+</joint>
+
+<!-- Balise Gazebo qui ajoute le capteur caméra -->
+<gazebo reference="camera_link">
+  <sensor type="camera" name="camera1">
+    <update_rate>30.0</update_rate>
+    <camera>
+      <horizontal_fov>1.047</horizontal_fov>
+      <image>
+        <width>640</width>
+        <height>480</height>
+        <format>R8G8B8</format>
+      </image>
+      <clip>
+        <near>0.1</near>
+        <far>50</far>
+      </clip>
+    </camera>
+    <plugin name="camera_controller" filename="libgazebo_ros_camera.so">
+      <alwaysOn>true</alwaysOn>
+      <cameraName>my_camera</cameraName>
+      <imageTopicName>image_raw</imageTopicName>
+      <cameraInfoTopicName>camera_info</cameraInfoTopicName>
+      <frameName>camera_link</frameName>
+    </plugin>
+  </sensor>
+</gazebo>
+
+<!-- LiDAR sensor (Gazebo Laser) -->
+<gazebo reference="base_link">
+  <sensor name="lidar_sensor" type="ray">
+    <pose>0 0 0.15 0 0 0</pose>        <!-- Position sur le robot -->
+    <visualize>true</visualize>         <!-- Voir les rayons dans Gazebo (facultatif) -->
+    <update_rate>10.0</update_rate>      <!-- Fréquence de publication -->
+    <ray>
+      <scan>
+        <horizontal>
+          <samples>360</samples>       <!-- Points par révolution -->
+          <resolution>1</resolution>
+          <min_angle>-1.5708</min_angle> <!-- -90° -->
+          <max_angle>1.5708</max_angle>  <!-- +90° -->
+        </horizontal>
+      </scan>
+      <range>
+        <min>0.1</min>   <!-- distance minimale -->
+        <max>10.0</max>  <!-- distance maximale -->
+      </range>
+    </ray>
+
+    <!-- Plugin Gazebo ROS Laser -->
+    <plugin name="gazebo_ros_laser" filename="libgazebo_ros_laser.so">
+      <topicName>/scan</topicName>    <!-- Topic ROS de sortie -->
+      <frameName>laser_link</frameName> <!-- Frame du capteur -->
+      <updateRate>10.0</updateRate>
+      <gaussianNoise>0.01</gaussianNoise> <!-- Bruit simulé si souhaité -->
+    </plugin>
+
+  </sensor>
+</gazebo>
+
+<link name="ground_link">
+  <!-- Visuel : .dae -->
+  <visual name="ground_visual">
+    <geometry>
+      <mesh filename="package://weed_simulation/models/ground_plane_dae/meshes/sh611.dae" scale="1 1 1"/>
+    </geometry>
+    <material name="green_mat">
+      <color rgba="0 1 0 1"/>
+    </material>
+  </visual>
+
+  <!-- Collision : box simple avec size correct -->
+  <collision name="ground_collision">
+    <geometry>
+      <box>
+        <size>20 30 0.1</size>
+      </box>
+    </geometry>
+  </collision>
+
+  <!-- Inertial léger -->
+  <inertial>
+    <mass value="0.1"/>
+    <inertia ixx="0.01" ixy="0" ixz="0" iyy="0.01" iyz="0" izz="0.01"/>
+  </inertial>
+</link>
+
+<joint name="ground_joint" type="fixed">
+  <parent link="base_link"/>
+  <child link="ground_link"/>
+  <origin xyz="0 0 0" rpy="0 0 0"/>
+</joint>
+
+
+
+
+</robot>
