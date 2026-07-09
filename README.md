@@ -8,7 +8,7 @@ Conception d'un robot mobile autonome destiné à la détection de mauvaises her
 
 ##  Objectifs
 
-- Concevoir un robot mobile de A à Z (mécanique complète) sous SolidWorks
+- Concevoir un robot mobile sous SolidWorks
 - Exporter le modèle en URDF pour l'intégrer dans l'écosystème ROS
 - Simuler le comportement moteur du robot (déplacements) sous Gazebo/ROS1
 - Développer un système de détection de mauvaises herbes par vision par ordinateur (YOLO)
